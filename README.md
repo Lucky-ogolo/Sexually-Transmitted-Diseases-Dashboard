@@ -7,6 +7,8 @@ This project focuses on analyzing and visualizing data related to **sexually tra
 Using **Power BI**, the project transforms raw health data into an **interactive dashboard** that highlights disease trends, prevalence, and distribution patterns. The goal is to provide a clear overview of how diseases evolve over time and across populations.
 
 ---
+![](https://github.com/Lucky-ogolo/Sexually-Transmitted-Diseases-Dashboard/blob/fe33b1f6bec1d3bf7b41493bf57db80b48780a9b/Screenshot%202026-04-10%20071822.png)
+
 
 ## 🎯 Problem Statement
 The dashboard aims to answer key public health questions such as:
@@ -130,6 +132,3 @@ Ogolo lucky -  Data Analyst
   - 💼 🔗[LinkedIn](www.linkedin.com/in/lucky-ogolo/)
   - 📧 🔗[Email](luuckyyyy@gmail.com) 
 
-## 📸Dashboard Preview
-
-![](https://github.com/Lucky-ogolo/Sexually-Transmitted-Diseases-Dashboard/blob/fe33b1f6bec1d3bf7b41493bf57db80b48780a9b/Screenshot%202026-04-10%20071822.png)
